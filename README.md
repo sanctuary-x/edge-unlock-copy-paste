@@ -10,6 +10,7 @@
 - 清理 `oncopy` / `onpaste` / `oncontextmenu` 等行内事件
 - 覆盖 `user-select: none` 的样式限制（含动态插入的节点）
 - 改写 `Event.prototype.preventDefault`，让页面无法取消剪贴板相关的事件
+- 尤其可以用于学习通和头歌平台的限制接触
 
 ## 安装
 
